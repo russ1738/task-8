@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;     
+    background: #81D4FA; /* Sky blue background from your image */
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.calculator {
+    background-color: #ECEFF1; /* Light grey body */
+    padding: 20px;
+    border-radius: 15px;
+    border: 4px solid #263238; /* Thick navy border */
+    width: 280px;
+    box-shadow: 0 10px 0px #263238; /* Simple 2D shadow effect */
+}
+
+.display {
+    width: 100%;
+    height: 60px;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 28px;
+    text-align: right;
+    outline: none;
+    color: #37474F;
+    background: #E1E2D1; /* Slightly greenish LCD look */
+    border: 3px solid #263238;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+button {
+    height: 50px;
+    border: 2px solid #263238; /* Navy button borders */
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #ffffff;
+    background: #546E7A; /* Blue-grey buttons */
+    transition: transform 0.1s;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+/* Operator buttons (+ - * /) */
+.op { 
+    background: #78909C; 
+}
+
+/* Clear and Delete */
+.danger { 
+    background: #455A64; 
+}
+
+/* The Zero Button spans two columns */
+.zero {
+    grid-column: span 2;
+}
+
+/* The Orange Equal Button */
+.equal { 
+    background: #FF8F00; /* Vibrant orange */
+    grid-row: span 2; /* To match the vertical look in your image */
+    height: 108px; /* Adjusted height for spanning two rows */
+}
